@@ -1,0 +1,12 @@
+\\fs7\Documents$\455797\Documents\projects\RPS\bin\Debug\RPS.exe.config
+\\fs7\Documents$\455797\Documents\projects\RPS\bin\Debug\RPS.exe
+\\fs7\Documents$\455797\Documents\projects\RPS\bin\Debug\RPS.pdb
+\\fs7\Documents$\455797\Documents\projects\RPS\obj\Debug\RPS.csproj.AssemblyReference.cache
+\\fs7\Documents$\455797\Documents\projects\RPS\obj\Debug\RPS.Properties.Resources.resources
+\\fs7\Documents$\455797\Documents\projects\RPS\obj\Debug\RPS.csproj.GenerateResource.cache
+\\fs7\Documents$\455797\Documents\projects\RPS\obj\Debug\RPS.csproj.CoreCompileInputs.cache
+\\fs7\Documents$\455797\Documents\projects\RPS\obj\Debug\RPS.exe
+\\fs7\Documents$\455797\Documents\projects\RPS\obj\Debug\RPS.pdb
+\\fs7\Documents$\455797\Documents\projects\RPS\obj\Debug\RPS.exe.config
+\\fs7\Documents$\455797\Documents\projects\RPS\obj\Debug\RPS.RPSMain.resources
+\\fs7\Documents$\455797\Documents\projects\RPS\obj\Debug\RPS.SettingsForm.resources
